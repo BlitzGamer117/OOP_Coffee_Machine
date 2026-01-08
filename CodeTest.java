@@ -1,7 +1,7 @@
 package OOP.Coffee_code;
 import java.util.ArrayList;
 
-public class CoffeeMachineTest {
+public class CodeTest {
     public static void main(String[] args) {
         // 1. Настройка на монетите в машината (Начален капитал)
         int[] initialCoins = {10, 20, 50, 50, 50, 50};
